@@ -1,0 +1,36 @@
+{
+  "name": "skills-library",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "lint": "eslint",
+    "test": "node --test tests/*.test.ts",
+    "db:import": "node --env-file=.env.local scripts/import-sqlite.ts"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "jszip": "^3.10.2",
+    "marked": "^18.4.5",
+    "next": "16.5.3",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "type": "module"
+}
